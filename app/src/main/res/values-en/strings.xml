@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Math App</string>
+    <string name="start_game">Start Game</string>
+    <string name="about_app">About The Game</string>
+    <string name="preferences">Preferences</string>
+    <string name="about_app_content">Math game for those who want to practise adding numbers.\u000A\u000ASelect the length of the round in preferences.\u000AStart a game and type in numbers and → to check if correct.\u000AThe game tells you whether it is correct or not.\u000A\u000ACreated for a school project in app development.</string>
+    <string name="language">Language</string>
+    <string name="problems_number">Number of Math Tasks</string>
+    <string name="exit_title">You sure?</string>
+    <string name="exit_text">Are you sure you want to quit?</string>
+    <string name="complete_text">Do you want to play another round?</string>
+    <string name="button_confirm">Confirm</string>
+    <string name="button_dismiss">Dismiss</string>
+    <string name="complete_title">Round over</string>
+    <string name="wrong_title">Wrong answer</string>
+    <string name="wrong_text">The correct answer is:</string>
+</resources>

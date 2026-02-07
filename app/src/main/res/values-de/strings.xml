@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mathe-App</string>
+    <string name="start_game">Spiel starten</string>
+    <string name="about_app">Über das Spiel</string>
+    <string name="preferences">Präferenzen</string>
+    <string name="about_app_content">Mathe-Spiel für alle, die das Addieren üben möchten.\u000A\u000AWählen Sie die Länge der Runde in den Einstellungen.\u000AStarten Sie ein Spiel und geben Sie Zahlen und → ein, um zu überprüfen, ob sie richtig sind.\u000ADas Spiel sagt Ihnen, ob es richtig ist oder nicht.\u000A\u000AEntwickelt für ein Schulprojekt in App-Entwicklung.</string>
+    <string name="language">Sprache</string>
+    <string name="problems_number">Anzahl der Mathematikaufgaben</string>
+    <string name="exit_title">Sicher?</string>
+    <string name="exit_text">Möchten Sie wirklich beenden?</string>
+    <string name="complete_title">Runde vorbei</string>
+    <string name="complete_text">Möchtest du noch eine Runde spielen?</string>
+    <string name="button_confirm">Bestätigen</string>
+    <string name="button_dismiss">Abbrechen</string>
+    <string name="wrong_title">Falsche Antwort</string>
+    <string name="wrong_text">Die richtige Antwort lautet:</string>
+</resources>

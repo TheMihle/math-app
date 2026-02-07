@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Matte App</string>
+    <string name="start_game">Start Spill</string>
+    <string name="about_app">Om Spillet</string>
+    <string name="preferences">Preferanser</string>
+    <string name="about_app_content">Matte spillet for de som vil øve på å regne pluss stykker.\u000A\u000AVelg lengde på runde i preferanser.\u000AStart et spill og skriv tall og → for å prøve svaret ditt.\u000ASpillet sier i fra om det er riktig eller ikke.\u000A\u000ALaget for et skole prosjekt i Apputvikling.</string>
+    <string name="language">Språk</string>
+    <string name="problems_number">Antall Matte Oppgaver</string>
+    <string name="exit_title">Sikker?</string>
+    <string name="exit_text">Sikker på at du vil avslutte?</string>
+    <string name="complete_text">Vil du spille en ny runde?</string>
+    <string name="button_confirm">Bekreft</string>
+    <string name="button_dismiss">Avbryt</string>
+    <string name="complete_title">Runde over</string>
+    <string name="wrong_title">Feil svar</string>
+    <string name="wrong_text">Riktig svar er:</string>
+</resources>
